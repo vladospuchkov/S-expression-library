@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог интернет-магазина</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+    h1 { border-bottom: 2px solid #2563eb; padding-bottom: .4rem; }
+    .category { margin: 1.5rem 0; padding: 1rem; background: #f8fafc; border-radius: 8px; }
+    .item { margin: .75rem 0; padding: .75rem 1rem; border-left: 4px solid #16a34a; background: #fff; }
+    .item.out-of-stock { border-left-color: #dc2626; opacity: .7; }
+    .item h3 { margin: 0 0 .35rem; }
+    .price { font-weight: 700; color: #2563eb; }
+    .tag { display: inline-block; margin-right: .4rem; padding: .1rem .45rem; border-radius: 999px; background: #e0e7ff; font-size: .85rem; }
+  </style>
+</head>
+<body>
+<section class="catalog" data-currency="RUB">
+  <h1>Каталог товаров</h1>
+<section class="category" id="cat-books">
+  <h2>Книги и учебники</h2>
+<article class="item in-stock" data-id="b-1">
+<h3>Clojure для практиков</h3><p class="price">1161.0 ₽</p><p class="author">Автор: Иван Петров</p><p class="tags">Теги: <span class="tag">clojure</span><span class="tag">fp</span></p>
+</article><article class="item in-stock" data-id="b-2">
+<h3>Структуры данных и алгоритмы</h3><p class="price">801.0 ₽</p><p class="author">Автор: Анна Смирнова</p>
+</article>
+</section><section class="category" id="cat-electronics">
+  <h2>Электроника</h2>
+<article class="item in-stock" data-id="e-2">
+<h3>Беспроводная мышь</h3><p class="price">1980.0 ₽</p><p class="brand">Бренд: Logitech</p><p class="tags">Теги: <span class="tag">wireless</span><span class="tag">office</span></p>
+</article>
+</section>
+</section>
+</body>
+</html>
